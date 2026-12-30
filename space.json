@@ -1,0 +1,8 @@
+{
+  "description": "A mobile clipping tool that turns long YouTube and Twitch videos from a pasted link into vertical 9:16 short clips.",
+  "entry": "client/dist/index.html",
+  "name": "Clipping Tool",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "clipping-tool"
+}
