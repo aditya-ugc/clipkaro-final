@@ -1,0 +1,76 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798522030688,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1798522030688,
+      "tag": "0002_clipping_jobs_and_clips",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1798522341716,
+      "tag": "0003_upload_source_and_trending_streams",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1798524798123,
+      "tag": "0004_premium_layouts_captions_progress_templates",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1798525241516,
+      "tag": "0005_step_pipeline_state",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1798529487508,
+      "tag": "0006_live_capture_trending_started_attempts",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1798544193784,
+      "tag": "0007_hook_template_and_source_cache",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1798597929837,
+      "tag": "0008_audio_dub_voice",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1798598254138,
+      "tag": "0009_dub_cache_audio_bytes",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1798600745056,
+      "tag": "0010_per_device_isolation",
+      "breakpoints": true
+    }
+  ]
+}
